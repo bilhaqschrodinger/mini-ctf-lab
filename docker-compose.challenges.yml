@@ -1,0 +1,14 @@
+# Isolated sandbox compose for the 4 CTF challenges (Tahap 2).
+# Challenges run on `ctf_sandbox_net` with NO network route to `ctf_platform_net` / PostgreSQL.
+
+networks:
+  ctf_sandbox_net:
+    driver: bridge
+    internal: false
+
+# Services will be activated in Tahap 2:
+# - 01-idor-receipt   (127.0.0.1:8001)
+# - 02-jwt-panel      (127.0.0.1:8002)
+# - 03-sqli-catalog   (127.0.0.1:8003)
+# - 04-ssrf-preview   (127.0.0.1:8004)
+services: {}
